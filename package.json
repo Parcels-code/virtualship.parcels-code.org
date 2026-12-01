@@ -28,7 +28,7 @@
     "date-fns-tz": "^3.2.0",
     "feed": "^6.0.0",
     "framer-motion": "^14.14.0",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "gray-matter": "^4.0.3",
     "isomorphic-dompurify": "~4.8.0",
     "next": "^16.4.6",
@@ -42,7 +42,7 @@
     "react-syntax-highlighter": "^16.1.2",
     "rehype-slug": "^6.0.0",
     "swr": "^2.5.1",
-    "three": "^0.186.1"
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
@@ -50,6 +50,6 @@
     "eslint-config-next": "^16.4.6",
     "playwright": "^1.65.1",
     "typescript": "^6.0.3",
-    "webpack": "^5.112.2"
+    "webpack": "^5.113.0"
   }
 }
