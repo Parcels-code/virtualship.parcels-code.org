@@ -19,4 +19,13 @@ export const VSPublications: Paper[] = [
     abstract:
       'Fieldwork is an essential part of marine sciences, yet student access to fieldwork and training is limited due to high costs, logistical challenges, and accessibility barriers. Traditional replacement exercises fail to capture the complexity and unpredictability of real-world research. To address this gap, immersive 360˚ videos were developed as part of an educational package to prepare students for working at sea by providing an authentic learning environment. The 360˚ videos and their educational potential are evaluated in terms of (1) student immersion and engagement, (2) learning outcomes, and (3) perceived quality and practicalities. A mixed-method approach combining quantitative surveys (n = 139), qualitative interviews (n = 13), and observational data was employed across two graduate-level oceanography courses. Results indicate high levels of immersion and engagement. Students reported a strong sense of presence and a clear understanding of life aboard a vessel. Students retained key information regarding instrument use and understood the possibilities and limitations of sea-based research. Students rated audiovisual and technology quality positively and although some technical difficulties occurred, they did not degrade general student satisfaction. Overall, the sessions with the 360˚ videos were feasible and well-received. These findings support the integration of 360˚ video technology into geoscience curricula as a scalable and engaging pedagogical tool, especially when real-world fieldwork is not feasible or as a preparatory exercise. This study also provides some practical guidelines and insights into integrating immersive virtual reality technologies.',
   },
+  {
+    title:
+      'The VirtualShip Classroom: Simulating fieldwork in the global ocean',
+    published_info: 'Oceanography, 39, 63-68',
+    authors: 'Atkins, JRC, EE Daniels, E van Sebille (2026)',
+    doi: 'https://doi.org/10.5670/oceanog.2026.e308',
+    abstract:
+      'Marine science relies on fieldwork for data collection, yet seagoing opportunities for students are limited due to high costs, logistical constraints, and environmental burdens. Here, we present the open, free, and modular VirtualShip Classroom platform for authentically simulating seagoing research. The framework has three core pillars: (1) a suite of open educational resources, (2) accessible and scalable software for simulating instrument measurements, and (3) 360° videos (virtual reality) for an immersive onboard experience. By deploying the VirtualShip Classroom, educators can build an authentic learning environment and broaden access to marine science education.',
+  },
 ]
